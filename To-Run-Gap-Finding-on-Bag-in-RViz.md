@@ -1,4 +1,4 @@
-Run in seperate terminals:
+**Run in seperate terminals:**
 
 roslaunch racecar teleop.launch
 
