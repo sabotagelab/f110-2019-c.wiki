@@ -3,7 +3,7 @@
       roscore
 2) Terminal 2
 
-      cd f110-2019-c/week4-wall-ws
+      cd f110-2019-c/week4-wall-ws/n
       source devel/setup.bash
       cd src/algorithms/wall_following/scripts
       ./control.py
