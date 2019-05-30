@@ -2,7 +2,7 @@
 
 `roslaunch racecar teleop.launch`
 
-`​roslaunch cartographer_ros f110_2d.launch`
+`​roslaunch cartographer_ros f110_2d_viz.launch`
 
 
 To save map:
