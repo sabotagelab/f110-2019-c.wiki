@@ -1,7 +1,7 @@
 ## For Cartographer:
 
 `roslaunch racecar teleop.launch`
-
+`source /home/nvidia/cartographer_ws/devel_isolated/setup.bash`
 `​roslaunch cartographer_ros f110_2d_viz.launch`
 
 
